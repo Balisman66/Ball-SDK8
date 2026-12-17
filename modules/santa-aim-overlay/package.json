@@ -1,0 +1,7 @@
+{
+  "name": "santa-aim-overlay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Santa claus Android floating aiming overlay and explicit platform stubs",
+  "main": "src/index.ts"
+}

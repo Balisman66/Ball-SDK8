@@ -1,0 +1,7 @@
+<resources>
+  <string name="santa_notification_channel">طبقة التصويب</string>
+  <string name="santa_notification_title">Santa claus يعمل</string>
+  <string name="santa_notification_text">الطبقة غير مستقبلة للمس؛ اختبر مروره إلى اللعبة بعد التثبيت. التصغير والإيقاف هنا.</string>
+  <string name="santa_minimize_action">تصغير</string>
+  <string name="santa_stop_action">إيقاف الطبقة</string>
+</resources>

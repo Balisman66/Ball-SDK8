@@ -1,0 +1,171 @@
+f_001.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_002.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_003.jpg: cue=null objects=31 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_004.jpg: cue=null objects=29 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_005.jpg: cue=null objects=28 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_006.jpg: cue=null objects=29 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_007.jpg: cue=null objects=31 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_008.jpg: cue=null objects=30 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_009.jpg: cue=null objects=30 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_010.jpg: cue=Ball(x=884.6842, y=209.36842, radius=12.5330715, confidence=0.82000005) objects=29 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_011.jpg: cue=null objects=28 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_012.jpg: cue=null objects=28 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_013.jpg: cue=null objects=28 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_014.jpg: cue=null objects=28 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_015.jpg: cue=null objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_016.jpg: cue=null objects=28 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_017.jpg: cue=Ball(x=769.7368, y=262.73685, radius=12.5330715, confidence=0.88) objects=30 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_018.jpg: cue=Ball(x=769.7368, y=262.73685, radius=12.5330715, confidence=0.88) objects=32 angle=4.642576 bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=1000 target=Ball(x=747.1579, y=234.0, radius=12.5330715, confidence=0.69312453) pocket=null
+f_019.jpg: cue=Ball(x=769.7368, y=262.73685, radius=12.5330715, confidence=0.88) objects=29 angle=4.5727625 bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=262 target=Ball(x=745.1053, y=234.0, radius=12.5330715, confidence=0.766927) pocket=Point2(x=900.48596, y=607.9364)
+f_020.jpg: cue=Ball(x=769.7368, y=262.73685, radius=12.5330715, confidence=0.88) objects=27 angle=4.6076694 bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=100 target=Ball(x=743.0526, y=238.10527, radius=12.5330715, confidence=0.6920672) pocket=Point2(x=337.93265, y=176.99078)
+f_021.jpg: cue=Ball(x=769.7368, y=262.73685, radius=12.5330715, confidence=0.88) objects=32 angle=1.2322025 bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=161 target=Ball(x=808.7368, y=322.26315, radius=12.5330715, confidence=0.6179269) pocket=Point2(x=1402.6989, y=579.7227)
+f_022.jpg: cue=Ball(x=769.7368, y=262.73685, radius=12.5330715, confidence=0.88) objects=28 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_023.jpg: cue=Ball(x=769.7368, y=262.73685, radius=12.5330715, confidence=0.88) objects=31 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_024.jpg: cue=Ball(x=769.7368, y=262.73685, radius=12.5330715, confidence=0.88) objects=30 angle=4.6076694 bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=535 target=Ball(x=745.1053, y=234.0, radius=12.5330715, confidence=0.76713514) pocket=Point2(x=843.08606, y=167.95833)
+f_025.jpg: cue=Ball(x=769.7368, y=262.73685, radius=12.5330715, confidence=0.88) objects=27 angle=4.6076694 bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=100 target=Ball(x=743.0526, y=238.10527, radius=12.5330715, confidence=0.6173048) pocket=Point2(x=337.93265, y=176.99078)
+f_026.jpg: cue=Ball(x=769.7368, y=262.73685, radius=12.5330715, confidence=0.88) objects=29 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_027.jpg: cue=Ball(x=769.7368, y=262.73685, radius=12.5330715, confidence=0.88) objects=28 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_028.jpg: cue=Ball(x=769.7368, y=262.73685, radius=12.5330715, confidence=0.88) objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_029.jpg: cue=Ball(x=769.7368, y=262.73685, radius=12.5330715, confidence=0.88) objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_030.jpg: cue=Ball(x=769.7368, y=262.73685, radius=12.5330715, confidence=0.88) objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_031.jpg: cue=Ball(x=769.7368, y=262.73685, radius=12.5330715, confidence=0.88) objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_032.jpg: cue=null objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_033.jpg: cue=null objects=28 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_034.jpg: cue=null objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_035.jpg: cue=null objects=29 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_036.jpg: cue=null objects=29 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_037.jpg: cue=null objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_038.jpg: cue=null objects=29 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_039.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_040.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_041.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_042.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_043.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_044.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_045.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_046.jpg: cue=null objects=31 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_047.jpg: cue=null objects=30 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_048.jpg: cue=null objects=30 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_049.jpg: cue=null objects=31 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_050.jpg: cue=null objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_051.jpg: cue=null objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_052.jpg: cue=Ball(x=802.5789, y=299.6842, radius=12.5330715, confidence=0.94000006) objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_053.jpg: cue=null objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_054.jpg: cue=null objects=26 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_055.jpg: cue=null objects=26 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_056.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_057.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_058.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_059.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_060.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_061.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_062.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_063.jpg: cue=null objects=30 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_064.jpg: cue=null objects=24 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_065.jpg: cue=Ball(x=605.5263, y=279.1579, radius=12.5330715, confidence=0.82000005) objects=28 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_066.jpg: cue=Ball(x=630.1579, y=225.78947, radius=12.5330715, confidence=0.94000006) objects=28 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_067.jpg: cue=null objects=25 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_068.jpg: cue=null objects=24 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_069.jpg: cue=null objects=25 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_070.jpg: cue=null objects=28 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_071.jpg: cue=null objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_072.jpg: cue=null objects=26 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_073.jpg: cue=null objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_074.jpg: cue=null objects=30 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_075.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_076.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_077.jpg: cue=null objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_078.jpg: cue=null objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_079.jpg: cue=null objects=25 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_080.jpg: cue=null objects=26 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_081.jpg: cue=null objects=26 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_082.jpg: cue=null objects=26 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_083.jpg: cue=null objects=25 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_084.jpg: cue=Ball(x=769.7368, y=176.52632, radius=12.5330715, confidence=0.82000005) objects=26 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_085.jpg: cue=null objects=25 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_086.jpg: cue=null objects=25 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_087.jpg: cue=null objects=26 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_088.jpg: cue=null objects=25 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_089.jpg: cue=Ball(x=638.3684, y=184.73685, radius=12.5330715, confidence=1.0) objects=26 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_090.jpg: cue=Ball(x=638.3684, y=184.73685, radius=12.5330715, confidence=0.82000005) objects=26 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_091.jpg: cue=Ball(x=638.3684, y=184.73685, radius=12.5330715, confidence=0.82000005) objects=28 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_092.jpg: cue=Ball(x=638.3684, y=184.73685, radius=12.5330715, confidence=0.82000005) objects=28 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_093.jpg: cue=null objects=28 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_094.jpg: cue=Ball(x=638.3684, y=184.73685, radius=12.5330715, confidence=0.82000005) objects=28 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_095.jpg: cue=Ball(x=638.3684, y=184.73685, radius=12.5330715, confidence=0.82000005) objects=28 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_096.jpg: cue=null objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_097.jpg: cue=Ball(x=638.3684, y=184.73685, radius=12.5330715, confidence=0.82000005) objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_098.jpg: cue=null objects=28 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_099.jpg: cue=null objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_100.jpg: cue=null objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_101.jpg: cue=null objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_102.jpg: cue=null objects=26 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_103.jpg: cue=null objects=24 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_104.jpg: cue=null objects=24 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_105.jpg: cue=Ball(x=876.4737, y=550.1053, radius=12.5330715, confidence=0.82000005) objects=24 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_106.jpg: cue=null objects=25 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_107.jpg: cue=null objects=25 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_108.jpg: cue=null objects=25 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_109.jpg: cue=null objects=24 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_110.jpg: cue=null objects=27 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_111.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_112.jpg: cue=null objects=26 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_113.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_114.jpg: cue=null objects=29 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_115.jpg: cue=null objects=26 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_116.jpg: cue=null objects=24 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_117.jpg: cue=null objects=25 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_118.jpg: cue=null objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_119.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_120.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_121.jpg: cue=null objects=31 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_122.jpg: cue=null objects=26 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_123.jpg: cue=null objects=24 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_124.jpg: cue=null objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_125.jpg: cue=null objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_126.jpg: cue=Ball(x=1114.579, y=385.89474, radius=12.5330715, confidence=0.82000005) objects=26 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_127.jpg: cue=null objects=24 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_128.jpg: cue=null objects=25 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_129.jpg: cue=null objects=24 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_130.jpg: cue=null objects=25 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_131.jpg: cue=null objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_132.jpg: cue=null objects=25 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_133.jpg: cue=null objects=31 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_134.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_135.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_136.jpg: cue=null objects=31 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_137.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_138.jpg: cue=null objects=31 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_139.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_140.jpg: cue=null objects=31 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_141.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_142.jpg: cue=null objects=22 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_143.jpg: cue=null objects=24 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_144.jpg: cue=null objects=32 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_145.jpg: cue=null objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_146.jpg: cue=null objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_147.jpg: cue=null objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_148.jpg: cue=null objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_149.jpg: cue=Ball(x=892.8947, y=176.52632, radius=12.5330715, confidence=0.82000005) objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_150.jpg: cue=Ball(x=892.8947, y=180.63158, radius=12.5330715, confidence=0.82000005) objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_151.jpg: cue=null objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_152.jpg: cue=null objects=24 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_153.jpg: cue=null objects=26 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_154.jpg: cue=null objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_155.jpg: cue=null objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_156.jpg: cue=null objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_157.jpg: cue=null objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_158.jpg: cue=null objects=22 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_159.jpg: cue=null objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_160.jpg: cue=null objects=24 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_161.jpg: cue=null objects=22 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_162.jpg: cue=null objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_163.jpg: cue=null objects=22 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_164.jpg: cue=null objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_165.jpg: cue=null objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_166.jpg: cue=null objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_167.jpg: cue=null objects=24 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_168.jpg: cue=Ball(x=1204.8948, y=443.3684, radius=12.5330715, confidence=0.88) objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_169.jpg: cue=null objects=22 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_170.jpg: cue=null objects=22 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
+f_171.jpg: cue=Ball(x=351.0, y=197.05263, radius=12.5330715, confidence=0.9066667) objects=23 angle=null bounds=TableBounds(left=325.39957, top=155.42526, right=1415.2319, bottom=620.4695) trailDots=null target=null pocket=null
